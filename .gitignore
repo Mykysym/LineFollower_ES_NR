@@ -1,0 +1,16 @@
+# Arduino / PlatformIO build output
+build/
+*.hex
+*.elf
+*.bin
+.pio/
+
+# Editor and IDE folders
+.vscode/
+.idea/
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
